@@ -16,11 +16,11 @@ export default function Home() {
                 <Link href='/meals' style={{textAlign: 'center'}}>
                     View Meals
                 </Link>
-                <Link href='/community' style={{textAlign: 'center'}}>
-                    View Community
-                </Link>
                 <Link href='/meals/share' style={{textAlign: 'center'}}>
                     View Shared Meals
+                </Link>
+                <Link href='/community' style={{textAlign: 'center'}}>
+                    View Community
                 </Link>
             </div>
         </main>

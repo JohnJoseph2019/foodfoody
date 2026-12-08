@@ -1,0 +1,30 @@
+import Link from 'next/link';
+import Image from 'next/image';
+import logoImg from '@/assets/logo.png';
+import classes from './main-header.module.css';
+
+export default function MainHeader() {
+    return (
+        <header className={classes.header}>
+            <Link href='/' className={classes.logo}>
+                <Image
+                    src={logoImg}
+                    alt='Next Level Food Logo'
+                    // width={50}
+                    // height={50}
+                />
+                Next Level Food
+            </Link>
+            <nav className={classes.nav}>
+                <ul>
+                    <li>
+                        <Link href='/meals'>Browse Meals</Link>
+                    </li>
+                    <li>
+                        <Link href='/community'>Foodies Community</Link>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+    );
+}
