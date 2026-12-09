@@ -10,6 +10,7 @@ export default function MainHeader() {
                 <Image
                     src={logoImg}
                     alt='Next Level Food Logo'
+                    priority
                     // width={50}
                     // height={50}
                 />
